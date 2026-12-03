@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "repository": "https://github.com/micelclaw/registry",
-  "release_tag": "2026.11.17-office-0.2.3",
+  "release_tag": "2026.12.03-documents-0.2.4",
   "core_packager_sha256": "261fba880c4d21caf62bb939d3b672f362d40e0ca95888eefb92075e6a3fe124",
   "recipes": [
     {
@@ -28,12 +28,12 @@
   "sources": [
     {
       "name": "documents",
-      "version": "0.2.3",
-      "source_revision": "b36cf4539264b5c3deb83ba7ab49124e2fbf53fa",
+      "version": "0.2.4",
+      "source_revision": "3a5d68e87c8da71ba202f98fb84f2e6ea5455398",
       "source": {
-        "url": "https://github.com/micelclaw/registry/releases/download/2026.11.17-office-0.2.3/documents-0.2.3-source.tar.gz",
-        "sha256": "13a1b652bdc758b6fe76c8c781397229dc2f01ff3a127a6e1ce6b8a442fd355d",
-        "bytes": 15485312
+        "url": "https://github.com/micelclaw/registry/releases/download/2026.12.03-documents-0.2.4/documents-0.2.4-source.tar.gz",
+        "sha256": "6175123b9e22c5ec11f146664a4bb4902e782c19e450ca6867e4710b997b685f",
+        "bytes": 15486428
       },
       "export": "Exact reviewed git archive; no Git metadata or history."
     },
