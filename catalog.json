@@ -3,7 +3,7 @@
   "packages": [
     {
       "name": "documents",
-      "version": "0.2.3",
+      "version": "0.2.4",
       "display_name": "Documents",
       "description": "Documents para Drive de Micelclaw",
       "app_level": 3,
@@ -15,17 +15,17 @@
       ],
       "repository": {
         "url": "https://github.com/micelclaw/registry",
-        "revision": "da59adac5846183aef5592868e4c7e4cb2b15110"
+        "revision": "11b59204b300e4c368fbec1e91fef08404ccda30"
       },
       "package": {
-        "url": "https://github.com/micelclaw/registry/releases/download/2026.11.17-office-0.2.3/documents-0.2.3.claw",
-        "sha256": "cde7462d8cbd524b81661b6b8f8c07196b01dd3443302b73a36a5679cd3b5369",
-        "bytes": 28254473
+        "url": "https://github.com/micelclaw/registry/releases/download/2026.12.03-documents-0.2.4/documents-0.2.4.claw",
+        "sha256": "311853d1b86b2bced8c06757b5513da5f8e46d5d27e36bcc145f55b292898c01",
+        "bytes": 28246201
       },
       "source": {
-        "url": "https://github.com/micelclaw/registry/releases/download/2026.11.17-office-0.2.3/documents-0.2.3-source.tar.gz",
-        "sha256": "13a1b652bdc758b6fe76c8c781397229dc2f01ff3a127a6e1ce6b8a442fd355d",
-        "bytes": 15485312
+        "url": "https://github.com/micelclaw/registry/releases/download/2026.12.03-documents-0.2.4/documents-0.2.4-source.tar.gz",
+        "sha256": "6175123b9e22c5ec11f146664a4bb4902e782c19e450ca6867e4710b997b685f",
+        "bytes": 15486428
       }
     },
     {
